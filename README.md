@@ -38,7 +38,7 @@ currently_learning:
 
 | Currently Working On | Currently Learning | Professional Experience |
 |:---:|:---:|:---:|
-| [Student Success Predictor](https://github.com/Lathika2710/student-success-predictor)<br>and other AI/ML projects | ML, DL, Neural Networks, DSA | **JM Vertex**<br>Current internship |
+| AI/ML projects | ML, DL, Neural Networks, DSA | **JM Vertex**<br>Current internship |
 
 **Community:** [IPS Tech Community](https://ips-community.netlify.app/)
 
@@ -207,8 +207,6 @@ Gesture Clash, a web game where you play Rock Paper Scissors with hand gestures 
 <img src="https://user-images.githubusercontent.com/74038190/212284094-e50ceae2-de86-4dd4-9452-7faf3ae5e38e.gif" width="100" alt="Developer animation" />
 
 ### Thank you for visiting!
-
-I'm glad you stopped by. Feel free to explore my projects and connect with me.
 
 <img src="https://komarev.com/ghpvc/?username=Lathika2710&label=Profile%20Views&color=2563EB&style=for-the-badge" alt="Profile views counter" />
 
