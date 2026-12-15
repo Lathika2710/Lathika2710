@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 120" width="900" height="120" role="img" aria-label="Closing banner: keep learning, keep building">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A192F"/><stop offset="1" stop-color="#112D55"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#3B82F6"/></linearGradient></defs>
+<style>@keyframes p{0%,100%{opacity:.3}50%{opacity:1}}.p{animation:p 3s ease-in-out infinite}@media (prefers-reduced-motion:reduce){.p{animation:none}}</style>
+<rect width="900" height="120" rx="18" fill="url(#bg)"/><path d="M0 70 C180 20 320 120 520 70 S800 30 900 75" fill="none" stroke="url(#ac)" stroke-width="3" class="p"/><text x="450" y="52" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="22" fill="#E2E8F0">Keep learning. Keep building.</text></svg>
